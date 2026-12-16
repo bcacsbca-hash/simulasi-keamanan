@@ -3,47 +3,73 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Simulasi Keamanan Login</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorium Keamanan Siber</title>
 <style>
 body {
   font-family: Arial;
   background: #eef2f7;
-  display: flex;
-  justify-content: center;
-  padding-top: 60px;
+  padding: 30px 15px;
 }
 .box {
   background: white;
+  max-width: 350px;
+  margin: auto;
   padding: 25px;
-  border-radius: 12px;
-  width: 300px;
+  border-radius: 14px;
   text-align: center;
 }
 input, button {
   width: 100%;
-  padding: 12px;
+  padding: 13px;
   margin-top: 12px;
   box-sizing: border-box;
 }
 button {
   background: #1769aa;
   color: white;
-  border: none;
-  border-radius: 6px;
+  border: 0;
+  border-radius: 7px;
+}
+.warning {
+  color: #b45309;
+  background: #fff7ed;
+  padding: 12px;
+  border-radius: 8px;
+}
+#hasil {
+  margin-top: 15px;
+  font-weight: bold;
 }
 </style>
 </head>
 <body>
 <div class="box">
-  <h2>SIMULASI LOGIN</h2>
-  <p>Latihan mengenali halaman phishing</p>
-  <input placeholder="Email contoh">
-  <input placeholder="Password contoh" type="password">
-  <button onclick="alert('Ini hanya simulasi. Jangan masukkan password asli!')">
+  <h2>LAB KEAMANAN SIBER</h2>
+  <p class="warning">
+    HALAMAN SIMULASI EDUKASI.
+    Jangan masukkan password asli.
+  </p>
+
+  <input placeholder="Email contoh"
+         autocomplete="off">
+  <input placeholder="Password contoh"
+         type="password"
+         autocomplete="off">
+
+  <button onclick="ujiLogin()">
     Uji Login
   </button>
-  <p>Halaman edukasi keamanan siber</p>
+
+  <div id="hasil"></div>
+  <p>Mode edukasi: data tidak dikirim atau disimpan.</p>
 </div>
+
+<script>
+function ujiLogin() {
+  document.getElementById("hasil").innerText =
+    "SIMULASI BERHASIL! Jangan pernah memasukkan password asli pada tautan mencurigakan.";
+}
+</script>
 </body>
 </html>
